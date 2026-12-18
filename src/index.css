@@ -1,0 +1,115 @@
+:root {
+  /* Modern Studio Palette */
+  --obsidian: #0b1120;
+  --obsidian-soft: #111827;
+  --obsidian-card: #1e293b;
+  --indigo: #6366f1;
+  --indigo-dark: #4f46e5;
+  --indigo-soft: #eef2ff;
+  --violet: #8b5cf6;
+  --emerald: #10b981;
+  --canvas-bg: #f8fafc;
+  --pure-white: #ffffff;
+  --border-subtle: #e2e8f0;
+  --border-muted: #cbd5e1;
+  --text-navy: #0f172a;
+  --text-slate: #64748b;
+
+  /* Semantic aliases mapped cleanly */
+  --dark-navy: var(--obsidian);
+  --dark-teal: var(--obsidian-soft);
+  --turquoise: var(--indigo);
+  --turquoise-dark: var(--indigo-dark);
+  --turquoise-soft: var(--indigo-soft);
+  --mint-white: var(--canvas-bg);
+  --mint-border: var(--border-subtle);
+  --mint-muted: var(--border-muted);
+
+  --white: var(--pure-white);
+  --lavender: var(--indigo);
+  --lavender-dark: var(--indigo-dark);
+  --lavender-light: var(--canvas-bg);
+  --lavender-border: var(--border-subtle);
+  --lavender-muted: var(--border-muted);
+  --text-main: var(--text-navy);
+  --text-muted: var(--text-slate);
+
+  --sage-green: var(--indigo);
+  --sage-green-dark: var(--indigo-dark);
+  --sage: var(--indigo);
+  --sage-dark: var(--indigo-dark);
+  --sage-soft: var(--indigo-soft);
+  --powder-blue-light: var(--pure-white);
+  --powder-border: var(--border-subtle);
+  --sunset-peach: var(--text-navy);
+  --warm-border: var(--border-subtle);
+  --warm-muted: var(--border-muted);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background: var(--canvas-bg);
+  color: var(--text-navy);
+  display: block;
+  min-width: 320px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
