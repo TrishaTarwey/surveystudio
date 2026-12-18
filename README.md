@@ -94,4 +94,4 @@ npm run lint
 
 ## Deployment Link
 
-- **Live Demo URL**: _Add your Vercel / Netlify / Render / Firebase Hosting URL after deploying `dist/` (build command: `npm run build`, output directory: `dist`)._
+- **Live Demo URL**: https://trishasurveystudio.online
